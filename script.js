@@ -4,6 +4,7 @@
 // x = "got"
 // var x
 // const x = true
+//" ` " template litral
 
 // creating variables using object([])
 // const wolf = ["wolf", 18, "faculty of science", "k-drama", "delsu"]
@@ -99,3 +100,84 @@
 // }else {
 //     alert("error syntax kindly re-think your choice of gender")
 // }
+ 
+// functions
+// function is a block of code that perform a specific task
+// function hi(){
+//     console.log("hello everyone")
+// }
+// hi()
+// // functions with parameters
+// function addition(firstnumber, secondnumber){
+//     console.log(firstnumber + secondnumber)
+// }
+// addition(7, 3)
+
+// const subs = substraction = (x, y) => console.log(x - y)
+// subs(10, 5)
+
+// yourname = (name) => console.log(`hello ${name}`)
+// yourname("emris")
+
+// function to convert byte to kilobyte
+// function byteToKilobyte(byte){
+//     console.log(`converting ${byte} byte to kilobyte`)
+//     kilobyte = byte * 1000
+//     console.log (`${byte} byte is equivalent to ${kilobyte} kilobyte`)
+// }
+// byteToKilobyte(2.2)
+
+
+// function dollarToNaira(dollarValue, dollarRate){
+//     let naira = dollarValue * dollarRate
+//     console.log(`the value of ${dollarValue} dollar is equal to ${naira} naira`)
+// }
+// dollarToNaira(923000, 1500)
+
+
+// function nairaToDollar(nairaValue, dollarRate){
+//     let dollar = nairaValue / dollarRate
+//     console.log(`the value of ${nairaValue} dollar is equal to ${dollar} dollar`)
+// }
+// nairaToDollar(1384500000, 1500)
+
+// Quadratic equation solver
+// let a = window.prompt("Enter value of a; ")
+// let b = window.prompt("Enter value of b; ")
+// let c = window.prompt("Enter value of c; ")
+// function quadraticEquation(a,b,c){
+//     let negativeB = -(b)
+//     // console.log(negativeB)
+//     let bSquared = b**2
+//     // console.log(bSquared)
+//     let fourAC = 4 * a * c
+//     // console.log(fourAC)
+//     let twoA = 2 * a
+//     // console.log(twoA)
+//     let squareRootValue = bSquared - fourAC
+//     // console.log(squareRootValue)
+//     let squareRootofsquareRootValue = Math.sqrt(squareRootValue)
+//     // console.log(squareRootofsquareRootValue)
+//     let resultpositive = (  negativeB + squareRootofsquareRootValue) / twoA 
+//     // console.log(resultpositive)
+//     let resultnegative = (  negativeB - squareRootofsquareRootValue) / twoA
+//     // console.log(resultnegative)
+//     console.log(`the value of X where a=${a}, b=${b}, c=${c} is X = ${resultpositive} or ${resultnegative}`)
+
+//     alert(`the value of X where a=${a}, b=${b}, c=${c} is X = ${resultpositive} or ${resultnegative}`)
+// }
+// quadraticEquation(a, b, c)
+
+// density calculator
+// let positiveMass = window.prompt("Enter value of mass; ")
+// let positiveVolume = window.prompt("Enter value of volume; ")
+
+// function densityCalculator(mass, volume){
+//     let density = mass / volume
+//     // console.log(`the density of the object is ${density}`)
+//     alert(`the density of the object is ${density}`)
+// }
+// densityCalculator(positiveMass, positiveVolume)
+
+let fruit = ["banana", "orange", "apple", "mango"]
+console.log(typeof(fruit));
